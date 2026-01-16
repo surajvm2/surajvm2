@@ -1,4 +1,6 @@
 ## Hi there 👋
+- I'm Suraj, Software Engineer, Backend team at [Punch](https://www.punch.trade/).
+- Personal Github: [surajv311](https://github.com/Surajv311)
 
 <!--
 **surajvm2/surajvm2** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
